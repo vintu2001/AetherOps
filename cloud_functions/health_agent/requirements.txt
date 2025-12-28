@@ -1,0 +1,4 @@
+functions-framework==3.5.0
+google-cloud-aiplatform==1.42.1
+google-cloud-pubsub==2.19.0
+httpx==0.26.0
